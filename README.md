@@ -46,7 +46,9 @@
 
 ### 运行
 
-下载 `NotifyManager.exe` 双击即可。若自行打包，把 `adb.exe`、`AdbWinApi.dll`、`AdbWinUsbApi.dll` 放进 `bin\` 再打包，程序会自动带上。
+到 [Releases](../../releases) 下载 `NotifyManager.exe` 双击即可，已内置 adb，不需要额外配置。
+
+自行打包时，把 `adb.exe`、`AdbWinApi.dll`、`AdbWinUsbApi.dll` 放进 `bin\` 再打包，程序会自动带上。仓库不提交这三个文件（体积 + 受 Android SDK Platform-Tools 许可约束）。
 
 从源码运行：
 
