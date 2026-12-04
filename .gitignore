@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+
+# 内置 adb（体积大且受 Android SDK 许可约束，请自行下载 platform-tools 放到 bin/）
+bin/*.exe
+bin/*.dll
+
+# 运行产物
+selftest.log
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
